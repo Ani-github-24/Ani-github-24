@@ -15,6 +15,11 @@
 | exp    : Freelance IT Support (50+ clients), ICPC Lead     |
 +------------------------------------------------------------+
 ```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ani-github-24/Ani-github-24/output/christmas-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ani-github-24/Ani-github-24/output/christmas-snake-light.svg" />
+  <img alt="Christmas contribution snake animation" src="https://raw.githubusercontent.com/Ani-github-24/Ani-github-24/output/christmas-snake.svg" />
+</picture>
 
 ### Tech Stack
 **Languages** <br>
