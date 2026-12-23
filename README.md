@@ -12,7 +12,7 @@
 | role   : 3rd-yr B.Tech CS, Amrita Vishwa Vidyapeetham      |
 | focus  : Full-Stack / Mobile App Dev / Software Eng        |
 | builds : React Web, Android, Flask Systems, Java Swing     |
-| exp    : Freelance IT Support (50+ clients), ICPC Lead     |
+| exp    : Freelance IT Support (50+ clients), ICPC Co-Lead     |
 +------------------------------------------------------------+
 ```
 <picture>
